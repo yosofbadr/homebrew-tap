@@ -1,8 +1,8 @@
 class Frameharbor < Formula
   desc "Copy camera cards to several drives and verify every copy"
   homepage "https://github.com/yosofbadr/frameharbor"
-  url "https://github.com/yosofbadr/frameharbor/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f2ffad66b748a799462824683357e8a420fda9eec4de2caa1fa7358c323eabe0"
+  url "https://github.com/yosofbadr/frameharbor/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "414ace2888a82d095c3212e857dbeb4c367a04f9f21b5f7e56170ab400a1ecf6"
   license "MIT"
   head "https://github.com/yosofbadr/frameharbor.git", branch: "main"
 
