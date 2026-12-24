@@ -5,7 +5,7 @@ on:
 permissions:
   contents: read
 jobs:
-  install:
+  quackless:
     strategy:
       fail-fast: false
       matrix:
@@ -29,3 +29,15 @@ jobs:
           open -g "$(brew --prefix)/opt/quackless/Quackless.app"; sleep 3; quackless status
           pkill -f Quackless.app/Contents/MacOS/Quackless; sleep 2
           open -g -b io.github.yosofbadr.quackless; sleep 3; quackless status
+  frameharbor:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - run: brew install yosofbadr/tap/frameharbor
+      - run: brew test yosofbadr/tap/frameharbor
+      - run: brew audit --strict yosofbadr/tap/frameharbor
+        if: always()
