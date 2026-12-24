@@ -13,8 +13,8 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
-      - run: brew install --HEAD yosofbadr/tap/quackless
-      - run: brew test --HEAD yosofbadr/tap/quackless
+      - run: brew install yosofbadr/tap/quackless
+      - run: brew test yosofbadr/tap/quackless
       - run: brew audit --strict yosofbadr/tap/quackless
         if: always()
       - name: The command opens the app
