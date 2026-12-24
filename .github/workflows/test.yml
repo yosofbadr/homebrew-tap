@@ -1,0 +1,31 @@
+name: Test
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - run: brew install --HEAD yosofbadr/tap/quackless
+      - run: brew test --HEAD yosofbadr/tap/quackless
+      - run: brew audit --strict yosofbadr/tap/quackless
+        if: always()
+      - name: The command opens the app
+        run: |
+          quackless on || [ $? = 4 ]
+          quackless status --json
+          pgrep -fl Quackless.app/Contents/MacOS/Quackless
+      - name: Finds the app the way the Raycast extension does
+        if: always()
+        run: |
+          pkill -f Quackless.app/Contents/MacOS/Quackless; sleep 2
+          open -g "$(brew --prefix)/opt/quackless/Quackless.app"; sleep 3; quackless status
+          pkill -f Quackless.app/Contents/MacOS/Quackless; sleep 2
+          open -g -b io.github.yosofbadr.quackless; sleep 3; quackless status
