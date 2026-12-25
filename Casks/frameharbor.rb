@@ -1,6 +1,6 @@
 cask "frameharbor" do
-  version "0.1.1"
-  sha256 "7748b5b820c23591ac4225fffe34c3d4062d01b1a1199d7e316c6cafb113e919"
+  version "0.1.2"
+  sha256 "97b2c9a65991e8f229fc9c7cdd78a6e273eab0c9830c870a6ea768128c02e258"
 
   url "https://github.com/yosofbadr/frameharbor/releases/download/v#{version}/FrameHarbor-#{version}.zip"
   name "FrameHarbor"
