@@ -1,8 +1,8 @@
 class Quackless < Formula
   desc "Keep music and videos at full volume during calls"
   homepage "https://github.com/yosofbadr/quackless"
-  url "https://github.com/yosofbadr/quackless/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1b3393f04d16d02ed1b45dd52c0652e9f96f5a6108444575dcb1638f10e654a7"
+  url "https://github.com/yosofbadr/quackless/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2add2ec668b1fb87e159210b550f4e63db596b005096264d7d4ea1236039a8de"
   license "MIT"
   head "https://github.com/yosofbadr/quackless.git", branch: "main"
 
