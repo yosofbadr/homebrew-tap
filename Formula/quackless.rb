@@ -1,8 +1,8 @@
 class Quackless < Formula
   desc "Per-app audio mixer, call anti-ducking, and dictation mic gate for macOS"
   homepage "https://github.com/yosofbadr/quackless"
-  url "https://github.com/yosofbadr/quackless/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "dd6b57d0a37289b6a3c00654f6041c425603b7628ae426a706592aea2d8f515c"
+  url "https://github.com/yosofbadr/quackless/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "094248b61c870657614e3068257f0cbca1e5735cb83c4aee92bbbb4bfa8ab23d"
   license "MIT"
   head "https://github.com/yosofbadr/quackless.git", branch: "main"
 
