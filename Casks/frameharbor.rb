@@ -5,7 +5,7 @@ cask "frameharbor" do
   url "https://github.com/yosofbadr/frameharbor/releases/download/v#{version}/FrameHarbor-#{version}.zip"
   name "FrameHarbor"
   desc "Copy camera cards to several drives and verify every copy"
-  homepage "https://github.com/yosofbadr/frameharbor"
+  homepage "https://frameharbor.yosofbadr.com"
 
   livecheck do
     url :url
