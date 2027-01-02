@@ -8,6 +8,7 @@ brew install yosofbadr/tap/gh-run-tail
 brew install yosofbadr/tap/mcp-auth-local
 brew install yosofbadr/tap/mcp-pool
 brew install yosofbadr/tap/taildns
+brew install yosofbadr/tap/mail-alias
 brew install yosofbadr/tap/motif
 brew install yosofbadr/tap/watchless
 brew install yosofbadr/tap/quackless
@@ -21,6 +22,7 @@ brew install --cask yosofbadr/tap/tinyclip
 - **[mcp-auth-local](https://github.com/yosofbadr/mcp-auth-local)** — local MCP OAuth proxy, multi-account manager, and web dashboard with Keychain storage and Entra ID fixes.
 - **[mcp-pool](https://github.com/yosofbadr/mcp-pool)** — shared local daemon for stdio MCP servers across coding agents, with Playwright per-client tab isolation.
 - **[taildns](https://github.com/yosofbadr/taildns)** — zero-config single-binary private DNS server for Tailscale with custom domains, wildcards, and live peer aliases.
+- **[mail-alias](https://github.com/yosofbadr/mail-alias-cli)** — manage SimpleLogin email aliases from the terminal or a coding agent with macOS Keychain storage.
 - **[Motif](https://motif.yosofbadr.com)** ([GitHub](https://github.com/yosofbadr/motif)) — search UI components from any shadcn registry, Git repository, or folder, and see them run.
 - **[Watchless](https://watchless.yosofbadr.com)** ([GitHub](https://github.com/yosofbadr/yt-transcript)) — get YouTube transcripts from the command line or an AI agent with no account or API key.
 - **[Quackless](https://quackless.yosofbadr.com)** ([GitHub](https://github.com/yosofbadr/quackless)) — keeps your music and videos at full volume during calls on macOS.
