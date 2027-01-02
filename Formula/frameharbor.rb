@@ -1,18 +1,18 @@
 class Frameharbor < Formula
   desc "Copy camera cards to several drives and verify every copy"
   homepage "https://frameharbor.yosofbadr.com"
-  version "0.1.2"
+  version "0.1.4"
   license "MIT"
   head "https://github.com/yosofbadr/frameharbor.git", branch: "main"
 
   on_arm do
-    url "https://github.com/yosofbadr/frameharbor/releases/download/v0.1.2/frameharbor-0.1.2-macos-arm64.tar.gz"
-    sha256 "9c73df4dcd0ccd6afdd51c64a4183c451300e1eb7b80f67733d7b3316b29e72b"
+    url "https://github.com/yosofbadr/frameharbor/releases/download/v0.1.4/frameharbor-0.1.4-macos-arm64.tar.gz"
+    sha256 "e7bb6767504b8678dfd52c2f8b8ae3ef93c25d052184ccf119ad16b5d336f877"
   end
 
   on_intel do
-    url "https://github.com/yosofbadr/frameharbor/archive/refs/tags/v0.1.2.tar.gz"
-    sha256 "c51b882e7daa44f39d831c11009430f558aa70ddb68300ee5ac9806a51204f6b"
+    url "https://github.com/yosofbadr/frameharbor/archive/refs/tags/v0.1.4.tar.gz"
+    sha256 "cff42d2086aef6edba60677e7645afe5cc30c725ceac155a1f67e6d4131a38ec"
     depends_on "rust" => :build
   end
 

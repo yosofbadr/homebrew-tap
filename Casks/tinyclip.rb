@@ -1,6 +1,6 @@
 cask "tinyclip" do
-  version "1.0.0"
-  sha256 "5bb2eb7cc4f22b1db3d029f1721e1b0ad249404c2a6135f576875422b49fdaea"
+  version "1.0.2"
+  sha256 "ac0b7410f7a021b8299e4e8373cf5cb00a28a019400520bd827d4b1cf1c3602e"
 
   url "https://github.com/yosofbadr/tinyclip/releases/download/v#{version}/TinyClip-#{version}.zip"
   name "TinyClip"
@@ -26,8 +26,6 @@ cask "tinyclip" do
   ]
 
   caveats <<~EOS
-    TinyClip isn't notarized yet, so macOS stops it the first time you open it.
-    Allow it under System Settings > Privacy & Security > Open Anyway.
     Open TinyClip once to add "Compress with TinyClip" to Finder's right-click menu.
   EOS
 end

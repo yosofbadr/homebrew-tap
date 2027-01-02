@@ -1,6 +1,6 @@
 cask "frameharbor" do
-  version "0.1.2"
-  sha256 "97b2c9a65991e8f229fc9c7cdd78a6e273eab0c9830c870a6ea768128c02e258"
+  version "0.1.4"
+  sha256 "0c0c6d70310ac34c568ae59a0a2724f57c546dbf5d494162c50e018d73818c4d"
 
   url "https://github.com/yosofbadr/frameharbor/releases/download/v#{version}/FrameHarbor-#{version}.zip"
   name "FrameHarbor"
@@ -25,9 +25,6 @@ cask "frameharbor" do
   ]
 
   caveats <<~EOS
-    FrameHarbor isn't notarized yet, so macOS stops it the first time you open it.
-    Allow it under System Settings > Privacy & Security > Open Anyway.
-
     For the command-line tool:
       brew install --formula yosofbadr/tap/frameharbor
   EOS

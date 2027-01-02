@@ -1,8 +1,8 @@
 class Quackless < Formula
   desc "Per-app audio mixer, call anti-ducking, and dictation mic gate for macOS"
   homepage "https://quackless.yosofbadr.com"
-  url "https://github.com/yosofbadr/quackless/releases/download/v0.2.2/quackless-0.2.2-src.tar.gz"
-  sha256 "251c29b9e8ee7f2a17d91fa2a7a2e89e0c3ff2d7c72b438e8fb718dc1ac42aaf"
+  url "https://github.com/yosofbadr/quackless/releases/download/v0.2.4/quackless-0.2.4-src.tar.gz"
+  sha256 "424c79d5aae05a81eb97b034fb742cae2995b1901e83114f5b1f9553ef17fdc7"
   license "MIT"
   head "https://github.com/yosofbadr/quackless.git", branch: "main"
 
@@ -11,6 +11,7 @@ class Quackless < Formula
   def install
     # Homebrew already runs the build in a sandbox, and macOS does not allow a second one inside it.
     ENV["SWIFT_FLAGS"] = "--disable-sandbox"
+    ENV["QUACKLESS_DISABLE_SPARKLE"] = "1"
     system "./scripts/build-app.sh"
     prefix.install "build/Quackless.app"
     bin.install_symlink prefix/"Quackless.app/Contents/Helpers/quackless"

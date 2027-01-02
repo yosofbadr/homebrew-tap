@@ -12,6 +12,7 @@ brew install yosofbadr/tap/mail-alias
 brew install yosofbadr/tap/motif
 brew install yosofbadr/tap/watchless
 brew install yosofbadr/tap/quackless
+brew install --cask yosofbadr/tap/quackless
 brew install yosofbadr/tap/frameharbor
 brew install --cask yosofbadr/tap/frameharbor
 brew install --cask yosofbadr/tap/tinyclip

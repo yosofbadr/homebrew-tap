@@ -123,6 +123,10 @@ def main() -> int:
     }
     jobs = [
         ("quackless", lambda v: bump_quackless(v)),
+        (
+            "quackless",
+            lambda v: bump_cask(ROOT / "Casks/quackless.rb", "quackless", "Quackless-{version}-macos.zip", v),
+        ),
         ("frameharbor", lambda v: bump_frameharbor_formula(v)),
         (
             "frameharbor",
